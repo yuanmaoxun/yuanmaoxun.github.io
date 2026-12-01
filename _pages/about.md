@@ -119,7 +119,7 @@ Jiawen Xi, Yu Zhang, Tianyi Zhao, Zhu Liu, **<u>Maoxun Yuan</u>**\*, Xingxing We
 
 Tianyi Zhao, Qihao Xu, Jiawen Xi, Duanni Meng, Bo Zhao, **<u>Maoxun Yuan</u>**\*, Xingxing Wei, Bo Li
 
-_The Association for the Advancement of Artificial Intelligence (**AAAI**), 2027_
+_Proceedings of the AAAI Conference on Artificial Intelligence (**AAAI**), 2027_
 
 📃[**Paper**](https://arxiv.org/html/2611.19493v1) 💾[**Code**](https://github.com/Zhao-Tian-yi/RelMLLM) ![img](https://img.shields.io/github/stars/Zhao-Tian-yi/RelMLLM?style=social) 
 </div>
@@ -131,7 +131,7 @@ _The Association for the Advancement of Artificial Intelligence (**AAAI**), 2027
 
 Yuteng Liu, Duanni Meng, Yimian Dai, **<u>Maoxun Yuan</u>**\*, Xingxing Wei, Bo Li
 
-_The Association for the Advancement of Artificial Intelligence (**AAAI**), 2027_
+_Proceedings of the AAAI Conference on Artificial Intelligence (**AAAI**), 2027_
 
 📃[**Paper**](https://arxiv.org/abs/2601.02837) 💾[**Code**](https://github.com/LYT-BUAA/SEF-DETR/) ![img](https://img.shields.io/github/stars/LYT-BUAA/SEF-DETR?style=social) 
 </div>
