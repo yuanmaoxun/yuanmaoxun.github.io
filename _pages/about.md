@@ -24,6 +24,9 @@ My research interest includes **Multimodal Perception**, **Multisource Data Fusi
       ⬆[08/2021]: We creat a new repository to collect <a href="https://github.com/yuanmaoxun/Awesome-RGBT-Fusion">RGB-T-Fusion methods</a> <img src="https://img.shields.io/github/stars/yuanmaoxun/Awesome-RGBT-Fusion?style=social"/>.
 </li>
 <li>
+      [12/2026] :&nbsp; 🎉🎉 Two paper is accepted by AAAI 2027 (<a href="https://arxiv.org/abs/2601.02837">SEF-DETR</a> and <a href="https://arxiv.org/pdf/2611.19493v1">RelMLLM</a>).
+</li>
+<li>
       [11/2026]  :&nbsp; 🔥🔥 <a href="https://ieeexplore.ieee.org/document/11278552">RSDet</a> becomes <b><font color="red"> ESI Hot & Highly Cited Paper </font></b>.
 </li>
 <li>
@@ -110,13 +113,25 @@ Jiawen Xi, Yu Zhang, Tianyi Zhao, Zhu Liu, **<u>Maoxun Yuan</u>**\*, Xingxing We
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/SEF-DETR1.png' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/RelMLLM.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models](https://arxiv.org/html/2611.19493v1)
+
+Tianyi Zhao, Qihao Xu, Jiawen Xi, Duanni Meng, Bo Zhao, **<u>Maoxun Yuan</u>**\*, Xingxing Wei, Bo Li
+
+_The Association for the Advancement of Artificial Intelligence (**AAAI**), 2027_
+
+📃[**Paper**](https://arxiv.org/html/2611.19493v1) 💾[**Code**](https://github.com/Zhao-Tian-yi/RelMLLM) ![img](https://img.shields.io/github/stars/Zhao-Tian-yi/RelMLLM?style=social) 
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/SEF-DETR1.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Breaking Self-Attention Failure: Rethinking Query Initialization for Infrared Small Target Detection](https://arxiv.org/abs/2601.02837)
 
 Yuteng Liu, Duanni Meng, Yimian Dai, **<u>Maoxun Yuan</u>**\*, Xingxing Wei, Bo Li
 
-<!-- _Arxiv, 2026_ -->
+_The Association for the Advancement of Artificial Intelligence (**AAAI**), 2027_
 
 📃[**Paper**](https://arxiv.org/abs/2601.02837)
 </div>
