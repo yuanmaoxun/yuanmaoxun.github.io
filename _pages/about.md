@@ -133,7 +133,7 @@ Yuteng Liu, Duanni Meng, Yimian Dai, **<u>Maoxun Yuan</u>**\*, Xingxing Wei, Bo 
 
 _The Association for the Advancement of Artificial Intelligence (**AAAI**), 2027_
 
-📃[**Paper**](https://arxiv.org/abs/2601.02837)
+📃[**Paper**](https://arxiv.org/abs/2601.02837) 💾[**Code**](https://github.com/LYT-BUAA/SEF-DETR/) ![img](https://img.shields.io/github/stars/LYT-BUAA/SEF-DETR?style=social) 
 </div>
 </div>
 
