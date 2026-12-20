@@ -307,19 +307,19 @@ _European Conference on Computer Vision (**ECCV**), 2022_
 
 # 💻 Academic Services
 ### **Conference Reviewer:** 
-- CVPR (2023-2026), ICCV (2023/2025), ECCV (2022/2024)
-- ACM MM (2023-2025), AAAI (2025/2026)
-- ACCV (2024), ICME  (2025), IGARSS (2025)
+CVPR, ICCV, ECCV, AAAI, ACMMM, Neurips, ICML, ICLR, ACCV, etc
+
 
 ### **Journal Reviewer:** 
-- IEEE Transactions on Image Processing (TIP)
+- IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
 - International Journal of Computer Vision (IJCV)
+- IEEE Transactions on Image Processing (TIP)
+- Pattern Recognition (PR)
 - IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
 - IEEE Transactions on Multimedia (TMM)
 - IEEE Transactions on Intelligent Transportation Systems (TITS)
 - IEEE Transactions on Geoscience and Remote Sensing (TGRS)
 - IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
-- Pattern Recognition (PR)
 - IEEE Transactions on Automation Science and Engineering (TASE)
 - ACM Transactions on Multimedia Computing Communications and Applications (TOMM)
 - Information Fusion (INFS)
