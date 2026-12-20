@@ -105,7 +105,7 @@ My research interest includes **Multimodal Perception**, **Multisource Data Fusi
 <div class='paper-box-text' markdown="1">
 [Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection](https://arxiv.org/abs/2612.28114)
 
-Duanni Meng, Xinhui Huang, **<u>Maoxun Yuan</u>**, Xingxing Wei
+Duanni Meng, Xinhui Huang, **<u>Maoxun Yuan</u>**\*, Xingxing Wei
 
 <!-- _Arxiv, 2026_ -->
 
@@ -117,7 +117,7 @@ Duanni Meng, Xinhui Huang, **<u>Maoxun Yuan</u>**, Xingxing Wei
 <div class='paper-box-text' markdown="1">
 [General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models](https://arxiv.org/abs/2612.26839)
 
-Jiawen Xi, Tianyi Zhao, Xue Yang, **<u>Maoxun Yuan</u>**, Xingxing Wei
+Jiawen Xi, Tianyi Zhao, Xue Yang, **<u>Maoxun Yuan</u>**\*, Xingxing Wei
 
 <!-- _Arxiv, 2026_ -->
 
