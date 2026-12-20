@@ -101,6 +101,42 @@ My research interest includes **Multimodal Perception**, **Multisource Data Fusi
 
 # 📝 Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/Phy-Adapter.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection](https://arxiv.org/abs/2612.28114)
+
+Duanni Meng, Xinhui Huang, **<u>Maoxun Yuan</u>**, Xingxing Wei
+
+<!-- _Arxiv, 2026_ -->
+
+📃[**Paper**](https://arxiv.org/abs/2612.28114)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/MA-OPD.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+[General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models](https://arxiv.org/abs/2612.26839)
+
+Jiawen Xi, Tianyi Zhao, Xue Yang, **<u>Maoxun Yuan</u>**, Xingxing Wei
+
+<!-- _Arxiv, 2026_ -->
+
+📃[**Paper**](https://arxiv.org/abs/2612.26839)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/MS-SAM.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection](https://arxiv.org/abs/2612.24651)
+
+**<u>Maoxun Yuan</u>**\*, Qihao Xu, Tianyi Zhao, Xingxing Wei
+
+<!-- _Arxiv, 2026_ -->
+
+📃[**Paper**](https://arxiv.org/abs/2612.24651)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/IRSTD-Agent1.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 [IRSTD-Agent: Agentic Infrared Small Target Detection via Zoom-Guided Interaction Learning](https://arxiv.org/abs/2610.05342)
